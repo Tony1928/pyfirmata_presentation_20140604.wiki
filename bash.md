@@ -1,6 +1,15 @@
 ---
+`nl file| wc -l` `cat -n file| wc -l`
+[http://linux.vbird.org/linux_basic/0220filemanager.php](http://linux.vbird.org/linux_basic/0220filemanager.php)
+
+
+---
 `sed command`
 [http://sed.sourceforge.net/sed1line_zh-CN.html](http://sed.sourceforge.net/sed1line_zh-CN.html)
+<br>
+[http://linux.vbird.org/linux_basic/0330regularex.php#sed](http://linux.vbird.org/linux_basic/0330regularex.php#sed)
+<br>
+[https://stackoverflow.com/questions/114814/count-non-blank-lines-of-code-in-bash](https://stackoverflow.com/questions/114814/count-non-blank-lines-of-code-in-bash)
 
 ---
 `psycho in github to test library based web development` <br>
