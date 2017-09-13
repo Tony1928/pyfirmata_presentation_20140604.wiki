@@ -16,7 +16,12 @@ Twitter: https://twitter.com/gar1t
 Github: https://github.com/gar1t
 e2: http://e2project.org
 </pre>
+<br>
+<pre style="color:green">
+The build vs. buy consideration is as old as the software industry itself. The explosion of quality open source software gives us even more buy options (even if we’re not paying for licenses). Changes are good that you’ll find something on github that is close to meeting your needs.
 
+The problem with buy options has always been that you’re taking a solution to someone else’s problem and applying it to your own. You must often adapt the off-the-shelf component to meet your needs – or, worse, adapt your needs to the software!
+</pre>
 
 ---
 
