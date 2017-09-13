@@ -22,6 +22,11 @@ e2: http://e2project.org
 
 ---
 ###e2 project a light otp ` 16 erl file in src` ` 1600 code `
+<br>
+[http://e2project.org/tutorial.html](http://e2project.org/tutorial.html)
+<br>
+>start_link/1 is called in the context of the client process. init/1 is called in the context of the server process.
+
 <pre>
 ================================================================================
 e2_application.erl      e2_log.erl          e2_reloader.erl      e2_supervisor.erl
