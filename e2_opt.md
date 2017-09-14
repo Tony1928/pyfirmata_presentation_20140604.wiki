@@ -2,8 +2,34 @@
 ###e2_opt [options] ` how to transform a source into a graphviz in 3 steps ` 
 
 ---
+#####5 apply material in s3 and s4 and using graphviz to generate png 
+<pre>
+
+</pre>
+element set1
+dict:f/2 dict:f/2 dict:n/0 dict:s/3
+erlang:f_i/2 erlang:i_s/1 erlang:m/2
+lists:f/3 lists:kf/3
+re:c/1 re:r/3
+
+element set2
+a_c/3#p2  a_c_o/2#p14 a_def/2  a_m/2  a_o/3  a_vd/2#p2
+c_c/1  c_c/2  c_e/2#p2  c_p/1  c_p/2#p2 c_r/2#p4  c_s/1  c_t/2#p12 c_v/1  c_v/2  f_c/2  
+i_c/1  i_c/2#p4  i_i_v/3#p2  i_o/2 
+v/2 v/3  vd/2  vd/3#p3  v_o/2#p2
+
+</pre>
+
+---
 #####4
 <pre>
+%%cat e2_opt* | sed '/^%/d'|grep "\:"|nl |less [cp notepad and edit the file _mfun]
+%%ll=$(cat  _mfun| cut  -c 13- | sort|nl )
+dict:f/2 dict:f/2 dict:n/0 dict:s/3
+erlang:f_i/2 erlang:i_s/1 erlang:m/2
+lists:f/3 lists:kf/3
+re:c/1 re:r/3
+===================================
 1 dict:fetch(Name, Opts) 
 {2 dict:find(Name, Opts) 3 dict:find(Name, Opts) 4 dict:find(Name, Opts) 5 dict:find(Val, Imp) 6 dict:find(Value, Implicit)} 
 {7 dict:new() 8 dict:new()} 
@@ -18,6 +44,15 @@
 ---
 #####3
 <pre>
+%%=======================================================
+%%[cp below to _f]
+%%ll=$(cat _f);for lll in $ll; do echo $lll;done [will print out one item \n]
+=======================================================
+a_c/3#p2  a_c_o/2#p14 a_def/2  a_m/2  a_o/3  a_vd/2#p2
+c_c/1  c_c/2  c_e/2#p2  c_p/1  c_p/2#p2 c_r/2#p4  c_s/1  c_t/2#p12 c_v/1  c_v/2  f_c/2  
+i_c/1  i_c/2#p4  i_i_v/3#p2  i_o/2 
+v/2 v/3  vd/2  vd/3#p3  v_o/2#p2
+
 %%=====================================================
 %% nano _number [cp step2]
 %% ll=$(cat _*| sed  '/   /d ; /^\t/d  ;/%%/d' | sort  | nl )
