@@ -1,4 +1,8 @@
 ---
+`cut -c 12- || cut -d ' ' -f 1 `
+[http://linux.vbird.org/linux_basic/0320bash.php](http://linux.vbird.org/linux_basic/0320bash.php)
+
+---
 `nl file| wc -l` `cat -n file| wc -l`
 [http://linux.vbird.org/linux_basic/0220filemanager.php](http://linux.vbird.org/linux_basic/0220filemanager.php)
 
