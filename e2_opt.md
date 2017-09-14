@@ -2,6 +2,20 @@
 ###e2_opt [options] ` how to transform a source into a graphviz in 3 steps ` 
 
 ---
+#####4
+<pre>
+1 dict:fetch(Name, Opts) 
+{2 dict:find(Name, Opts) 3 dict:find(Name, Opts) 4 dict:find(Name, Opts) 5 dict:find(Val, Imp) 6 dict:find(Value, Implicit)} 
+{7 dict:new() 8 dict:new()} 
+{9 dict:store(Name, Default, Opts) 10 dict:store(Name, Value, Opts) 11 dict:store(Val, Name, Imp)}
+
+12 erlang:fun_info(F, arity) 
+13 erlang:iolist_size(Val) 14 lists:member(Val, Values) 
+15 lists:foldl(fun apply_default/2, Opts0, Constraints). 16 lists:keyfind(Name, 1, Constraints) 
+
+17 re:compile(Pattern) 18 re:run(Val, Regex, [{capture, none}])
+</pre>
+---
 #####3
 <pre>
 %%=====================================================
