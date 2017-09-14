@@ -1,5 +1,5 @@
 ---
-###e2_opt [options]
+###e2_opt [options] ` how to transform a source into a graphviz in 3 steps ` 
 
 ---
 #####3
